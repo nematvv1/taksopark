@@ -239,8 +239,6 @@ def user_panel(p, u):
             print("Xato")
 
 park = Park("Park-1")
-
-# --- demo admin va user ---
 admin = User("admin", "999999999", "AA1234567", 25)
 admin.is_admin = True
 park.users.append(admin)
